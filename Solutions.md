@@ -22,27 +22,7 @@ else:
     print("Odd")
 ```
 
-# 3 - Octal 
-
-```py
-num = int(input)
-num2 = num  # Preserve the num for the verification
-
-if (num == 0):  # If num is 0, it wouldn't enter the loop
-    res = "0"
-else:
-    res = ""  # Create an empty string to construct our solution over it
-    while num > 0:  # While there are digits to process
-        res += str(int(num % 8))  # 12 % 8 = 4, add "4" to our result
-        num = int(num / 8)  # 12 / 8 = 1, set our next num to 1
-
-    res = res[::-1] # As we built our solution backwards, reverse the string
-
-print("Result: 0o", res, sep="")
-print("Confirmation:", oct(num2)) # Use this to confirm your results
-```
-
-# 4 - The string's classic 
+# 3 - The string's classic 
 
 ```py
 names = input().split()
@@ -63,7 +43,7 @@ else:  # There were two or more words
 print(name)
 ```
 
-# 5 - Case converter
+# 4 - Case converter
 
 ```py
 #  Function with 2 arguments, the full string and the separator
@@ -82,7 +62,40 @@ print("Function:", convert_camel_case(string, sep))  # Call the function and pri
 print("Generator:", "".join([(sep + letter.lower()) if letter.isupper() else letter for letter in string]))
 ```
 
-# 6 - Sort and comparison functions  
+# 5 - Octal 
+
+```py
+num = int(input)
+num2 = num  # Preserve the num for the verification
+
+if (num == 0):  # If num is 0, it wouldn't enter the loop
+    res = "0"
+else:
+    res = ""  # Create an empty string to construct our solution over it
+    while num > 0:  # While there are digits to process
+        res += str(int(num % 8))  # 12 % 8 = 4, add "4" to our result
+        num = int(num / 8)  # 12 / 8 = 1, set our next num to 1
+
+    res = res[::-1] # As we built our solution backwards, reverse the string
+
+print("Result: 0o", res, sep="")
+print("Confirmation:", oct(num2)) # Use this to confirm your results
+```
+
+# 6 - Anagrams
+
+```py
+# create a set from a given string's characters
+# (after converting them to lower-case if necessary)
+given_word = set(input().lower())
+
+# for each word in the given sentence
+for word in input().split():
+  if given_word == set(word.lower()):
+    print(word)
+```
+
+# 7 - Sort and comparison functions  
 
 ```py
 # a)
@@ -105,17 +118,4 @@ def sorting_key(t):  # Receives an element and return something for the function
 sorted_list = sorted(alist, key=sorting_key, reverse=True)
 
 print("b)", sorted_list[-1])
-```
-
-# 7 - Anagrams
-
-```py
-# create a set from a given string's characters
-# (after converting them to lower-case if necessary)
-given_word = set(input().lower())
-
-# for each word in the given sentence
-for word in input().split():
-  if given_word == set(word.lower()):
-    print(word)
 ```

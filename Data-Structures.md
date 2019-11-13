@@ -174,7 +174,7 @@ print("Our varibles:", x, y, z)
 
 ## Sets
 
-**Sets** are **unordered** collections of elements with **no duplicates**. Basic uses include membership testing and eliminating duplicate entries.  
+**Sets** are **unordered** **mutable** collections of elements with **no duplicates**. Basic uses include membership testing and eliminating duplicate entries.  
 Mathematical operations like union, intersection, difference, and symmetric difference.  
 - **Sets'** elements aren't indexed and we can't rely on them being in any specific order.  
 - To create a **Set**, we can use curly braces or the `set()` function. We should note that we can't do: `emptyset = {}` in order to create an empty set, as this would create an empty **[Dictionary](#dictionaries)**. To create an empty **Set**, we use: `emptyset = set()`.  
