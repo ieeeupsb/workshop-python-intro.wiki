@@ -69,7 +69,7 @@ output:
 
 # 6 - Anagrams
 Write Python code that will print the anagrams (words made from the same letters) of a given word from a given sentence. Be mindful of possible upper-case characters given to you (you should compare all characters as if they were the same case).  
-Note: you can assume that all given words are separated by a single space character and that words can only contain numbers and letters.  
+Note: you can assume that all given words are separated by a single space character and that words can only contain numbers and letters that are not repeated.  
 ```
 input:
 	lVe
