@@ -389,6 +389,24 @@ The ***format*** method is one of the most extensive formats in the
 
     ```
 
+## Fstrings
+
+Because nobody likes to use `format()`, Python 3.6 introduced **fstrings**. They allow you to create strings with your variables more easily.
+
+```py
+age = 20
+username = "Lucas"
+aString = f"The user {username} will be {age + 10} years old within 10 years"
+print(aString) # The user Lucas will be 30 years old within 10 years"
+``` 
+
+As you can see from this example, fstrings simply replace the varibles within the curly braces with its value. it also supports full Python instructions, such as the `age + 10` seen in the example above. As such, you could call:
+
+```py
+a = "lucas"
+f"Your name is {a.capitalize()}"  # Your name is Lucas
+```
+
 #### Sections
 
 Previous: [Variables](Variables)  
