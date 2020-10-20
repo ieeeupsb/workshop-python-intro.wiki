@@ -368,7 +368,6 @@ There are two different methods that convert an object into a string, whose use 
 - `__repr__()`  
     This method is supposed to give **an accurate representation** of your class object, so do try to give as many details as possible, as this can be used as an important debug tool.  
     A common technique is to give a constructor-like string that could replicate the object.
-- 
 
 ## Built-in Class Attributes
 
