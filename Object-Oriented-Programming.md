@@ -1,9 +1,8 @@
 ## Introduction
 
 In Python OOP is very simple, and follows the same basic principles of other languages, such as Java or C++:
-- **Abstraction** ?
 - **Inheritance:** A process of using details from a new class without modifying existing class
-- **Encapsulation:** Hiding the private details of a class from other objects
+- **Abstraction/Encapsulation:** Hiding the private details of a class from other objects
 - **Polymorphism:** A concept of using common operation in different ways for different data input
 
 ## Building a Class
