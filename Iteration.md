@@ -152,6 +152,8 @@ alist = ["a", "b", "c", "d"]
 iterate(iter(alist), print)
 ```
 
+***Note:*** The argument function_call will be discussed further in [Decorators](Decorators).
+
 #### Sections
 
 Previous: [Data Structures](Data-Structures)  

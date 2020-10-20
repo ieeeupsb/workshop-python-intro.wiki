@@ -1,4 +1,5 @@
 ## Introduction
+
 Functions are essential in keeping code efficient and readable.
 
 They usually are instructed to produce a ***return value*** from
@@ -163,6 +164,76 @@ a colon and the function definition.
 
 ```python
 print((lambda p: 1000 * (1 + p / 100) ** (10)) (5)) #  1628.89
+```
+
+## Variable Argument Functions
+
+Sometimes we need to pass an unknown number of arguments to a function, so we resort to variable argument functions. If you are wondering what this kind of witchery is, you have already seen and worked with such a function: Python's `format()` method.
+
+```py
+def var_args(an_argument, *args):
+    print(f"An argument: {an_argument}")
+    print(f"Args tuple: {args}")
+    for var in args:
+        print(var)
+
+var_args(1, 3, 5, "Olá", ["alist", "with", "items"])
+
+# An argument: 1
+# Args tuple: (3, 5, 'Olá', ['alist', 'with', 'items'])
+# 3
+# 5
+# Olá
+# ['alist', 'with', 'items']
+```
+
+Sometimes you need even more versatility however, for example take a look at [MatPlotLib's plot method](https://matplotlib.org/3.2.1/api/_as_gen/matplotlib.pyplot.plot.html) for an idea of how much information can be packed in a single method call. A large part of said magic requires the use of **keyword arguments** (`**kwargs`), which can be used alongside the variable number of arguments `*args`.  
+They are used to pass a variable number of named arguments, so you can think of it as a dictionary whose keys are always strings.
+
+```py
+def var_args(an_argument, *args, **kwargs):
+    print(f"An argument: {an_argument}")
+    print(f"Args tuple: {args}")
+    print(f"Kwargs dict: {kwargs}")
+    for key, value in kwargs.items():
+        print(f"({key}, {value})")
+
+var_args(1, "variable", "args", key1="aValue", anotherkey=42)
+
+# An argument: 1
+# Args tuple: ('variable', 'args')
+# Kwargs dict: {'key1': 'aValue', 'anotherkey': 42}
+# (key1, aValue)
+# (anotherkey, 42)
+```
+
+**Note:** While `*args` and `**kwargs` can have any name, these are considered the convention and you should try to use them whenever possible.
+
+
+### Why [It just works:tm:](https://youtu.be/YPN0qhSyWy8) ~ Sequence Unpacking
+
+The magic Python is using to allow for both `*args` and `**kwargs` is called sequence unpacking:
+- The `*` operator spreads/separates all elements from a list/tuple (if used on a dictionary it would be equivalent to `*adict.keys()`)
+- The `**` operator spreads/separates a mapping (dictionary) into the arguments of the function/method, passing the value to the parameter whose name matches the key. If a non-existant parameter is passed, it will result in a syntax error.  
+
+```py
+# A sample program to demonstrate unpacking of 
+# dictionary items using **
+def unpacking(a, b, c): 
+    print(a, b, c)
+
+# A call with unpacking of list
+l = [89, 144, 233]
+unpacking(*l)
+
+# A call with unpacking of dictionary 
+d = {'a':2, 'b':4, 'c':10} 
+unpacking(**d)
+
+# THIS CODE IS INCORRECT
+# This would try to attribute the value for 'd', but it doesn't exist
+d = {'a':2, 'b':4, 'd':10} 
+unpacking(**d)
 ```
 
 #### Sections

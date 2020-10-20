@@ -140,4 +140,4 @@ alist = [-4, -2, 0, 2, 4]
 
 #### Sections
 Previous: [Functions](Functions)  
-Next: [Modules](Modules)
+Next: [Decorators](Decorators)
