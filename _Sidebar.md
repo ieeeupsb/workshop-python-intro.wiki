@@ -29,6 +29,6 @@
 1. [Modules](Modules)
 
 [Exercises](Exercises)  
-[Solutions](Solutions)
-[OOP Exercises](OOP-Exercises)
-[OOP Solutions](OOP-Solutions)
+[Solutions](Solutions)  
+[OOP Exercises](OOP-Exercises)  
+[OOP Solutions](OOP-Solutions)  
