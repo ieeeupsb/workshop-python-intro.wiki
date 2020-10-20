@@ -18,6 +18,7 @@
 1. [Exercises](Exercises)
 1. [Solutions](Solutions)
 1. [OOP Exercises](OOP-Exercises)
+1. [OOP Solutions](OOP-Solutions)
 
 ## Presentation
 
