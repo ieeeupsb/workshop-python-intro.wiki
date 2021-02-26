@@ -140,7 +140,7 @@ class Person:
     def __init__(self, name):
         self.name = name
     
-    def aux():
+    def aux(self):
         self.a = 1
 
 p = Person("Eduardo")
@@ -300,15 +300,15 @@ In this example, the same method `greet()` is being used differently depending o
 
 ```python
 class American():
-    def greet():
+    def greet(self):
         print("Hello World!")
         
 class Spanish():
-    def greet():
+    def greet(self):
         print("Hola Mundo!")
 
 class Portuguese():
-    def greet():
+    def greet(self):
         print("Olá Mundo!")
             
 people = (American(), Spanish(), Portuguese())
